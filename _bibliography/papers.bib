@@ -1,6 +1,54 @@
 ---
 ---
 
+@article{factorsplat2027,
+  bibtex_show={true},
+  title={FactorSplat: Appearance-Controllable Gaussian Proxies for Medical Volume Rendering},
+  author={Gao, Zhongpai and Planche, Benjamin and Zheng, Meng and Choudhuri, Anwesa and Chen, Terrence and Wu, Ziyan},
+  year={2027},
+  journal={International Conference on Learning Representations (ICLR)},
+  html={https://arxiv.org/abs/2610.02382},
+  website={https://gaozhongpai.github.io/FactorSplat/},
+  preview={iclr27-1.png},
+  abstract={We present FactorSplat, a Gaussian proxy that learns several appearances of one medical scan while sharing its geometry, so that editing the transfer function (TF) no longer requires refitting. Each Gaussian stores local tissue and intensity samples: a direct lookup applies the requested region-specific TF, while a shared neural network and low-rank factors learn the remaining cinematic appearance change. Across seven CT and MR scans, FactorSplat improves mean PSNR by 1.10 to 1.52 dB over region-aware VEG, supporting unseen TFs at 524 FPS with 1.17 ms TF updates.}
+}
+
+@article{scope4d2027,
+  bibtex_show={true},
+  title={SCOPE-4D: Endoscopic 4D Geometry Foundation Models},
+  author={Zhou, Chaoyi and Gao, Zhongpai and Choudhuri, Anwesa and Zheng, Meng and Planche, Benjamin and Wang, Run and Chen, Terrence and Huang, Siyu and Wu, Ziyan},
+  year={2027},
+  journal={International Conference on Learning Representations (ICLR)},
+  html={https://arxiv.org/abs/2610.02343},
+  website={https://chaoyizh.github.io/SCOPE-4D-page/},
+  preview={iclr27-2.png},
+  abstract={We present SCOPE-4D, an endoscopic 4D geometry foundation model that jointly predicts camera parameters, dense geometry, and 3D tissue trajectories from monocular RGB video in a single forward pass. We build SCOPE-5K, approximately 5,000 clips spanning real and synthetic gastrointestinal endoscopy and laparoscopy, and introduce Common-Residual Motion (CRM) to constrain local deformation relative to common tissue movement. SCOPE-4D delivers strong in-domain and out-of-domain geometry, superior 3D tracking, and more stable long-sequence colon reconstruction.}
+}
+
+@article{spins2027,
+  bibtex_show={true},
+  title={Sparsely-Supervised Human Novel View Synthesis from a Single Image},
+  author={Dutta, Arindam and Zheng, Meng and Gao, Zhongpai and Planche, Benjamin and Choudhuri, Anwesa and Chen, Terrence and Wu, Ziyan and Roy-Chowdhury, Amit K.},
+  year={2027},
+  journal={IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  website={https://arid29.github.io/SPINS/},
+  code={https://github.com/arid29/SPINS},
+  preview={wacv27.png},
+  abstract={We introduce SPINS, a generalizable framework for single-view human 3D Gaussian Splatting reconstruction that needs only a sparse set of calibrated 2D views per subject during training, rather than textured meshes, SMPL priors, or dense multiview captures. A human-specific multiview diffusion module synthesizes consistent canonical views, and a reconstruction network renders its 3DGS prediction from progressively perturbed viewpoints and reconstructs the original sparse views from them, enforcing round-trip consistency.}
+}
+
+@article{xclipgs2027,
+  bibtex_show={true},
+  title={XClipGS: Exact Half-Space Clipping for Medical Volume Gaussian Splatting},
+  author={Gao, Zhongpai and Planche, Benjamin and Zheng, Meng and Choudhuri, Anwesa and Zhou, Chaoyi and Chen, Terrence and Wu, Ziyan},
+  year={2027},
+  journal={AAAI Conference on Artificial Intelligence (AAAI)},
+  html={https://arxiv.org/abs/2608.07760},
+  website={https://gaozhongpai.github.io/XClipGS/},
+  preview={aaai27.png},
+  abstract={We present XClipGS, which separates the render-time clip operator from supervision of the hidden interior when clipping planes cut through Gaussian-splatting proxies of medical volumes. Under the local affine model of EWA splatting, each half-space-restricted Gaussian's ray integral factorizes exactly into its 2D footprint and a conditional Gaussian CDF, giving a closed-form, differentiable per-splat operator with no learned clipping parameters. On eight CT and MRI volumes, XClipGS attains the highest PSNR on every volume while rendering at over 650 FPS, with roughly 40x less leakage than ClipGS on cut faces.}
+}
+
 @article{afil2026,
   bibtex_show={true},
   title={Failing Forward: Adaptive Failure-Informed Learning for Vision-Language-Action Models},
@@ -68,6 +116,21 @@
   html={https://arxiv.org/abs/2510.03312},
   preview={iclr26.png},
   abstract={We introduce Universal Beta Splatting (UBS), a unified framework that generalizes 3D Gaussian Splatting to N-dimensional anisotropic Beta kernels for explicit radiance field rendering. Unlike fixed Gaussian primitives, Beta kernels enable controllable dependency modeling across spatial, angular, and temporal dimensions within a single representation.}
+}
+
+@article{hni2026,
+  bibtex_show={true},
+  title={A Graphical Framework for Knowledge Exchange Between Humans and Neural Networks},
+  author={Zheng, Wanrong and Ge, Yunhao and Wang, Xingrui and Wu, Di and Xu, Zhi and Wu, Ziyan and Itti, Laurent},
+  year={2026},
+  journal={Journal of Imaging},
+  volume={12},
+  number={12},
+  pages={622},
+  html={https://arxiv.org/abs/2612.09996},
+  code={https://github.com/ZoeyZheng0/HumanNetworkInterface},
+  preview={jimaging26.png},
+  abstract={We present the Human-Network Interface (HNI), a framework that lets humans read and directly correct the reasoning of an image classification network. HNI translates the network's inference into class-specific Structural Concept Graphs of visual concepts and their relationships; human experts prune spurious concepts or relations, and a Graph Reasoning Network with partial knowledge distillation transfers the corrected logic back into the original architecture, improving accuracy on targeted error-prone classes without hurting the others.}
 }
 
 @article{chrome2025,
